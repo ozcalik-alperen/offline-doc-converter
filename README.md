@@ -1,6 +1,7 @@
-# Offline Document Converter, PDF Editor & Local Neural Translator — Showcase
+```markdown
+# Offline Document Converter, PDF Editor & Local Translator — Showcase
 
-A privacy-first Windows desktop utility (**Electron** + **React**) built to convert, edit, OCR, and translate technical documents locally on a workstation — eliminating third-party cloud uploads and file-size quotas.
+A local Windows desktop utility built to convert, merge/edit, OCR, and translate large technical documents directly on my computer — avoiding web upload limits and external cloud servers.
 
 ![Offline Document Converter Demo](docs/converter_demo.gif)
 
@@ -8,26 +9,16 @@ A privacy-first Windows desktop utility (**Electron** + **React**) built to conv
 
 ## Problem & Motivation
 
-While working with large engineering reports, scanned technical standards, and datasheets, web-based PDF and translation services repeatedly imposed strict page/file-size limits and required uploading files to external servers. I built this offline desktop application for daily personal use so the entire document workflow stays on the local machine.
+While working with long engineering reports, scanned standards, and datasheets, online PDF and translation sites constantly hit strict page or file-size limits and required uploading files to third-party servers. I put together this offline desktop workspace for daily personal use so everything runs locally on the machine.
+
+## Main Features
+
+* **Multi-Format Conversion:** Local conversion between `PDF`, `DOCX`, `PPTX`, `XLSX`, `JPG`, `PNG`, and `WebP` with full Turkish character support.
+* **PDF Workspace:** Merge multiple files, split or compress PDFs, highlight sections, and edit text inside PDF pages.
+* **Offline OCR:** Extracts selectable text from scanned PDFs and images locally using bundled `Tesseract` (`TR` / `EN`) language data.
+* **Offline Document Translation:** Uses a downloadable local translation model (`NLLB-200`) to translate documents without internet access while keeping page formatting.
 
 ---
 
-## Key Capabilities
-
-* **Multi-Format Document Conversion:** Local conversion across `PDF`, `DOCX`, `PPTX`, `XLSX`, `JPG`, `PNG`, and `WebP` with embedded Unicode font rendering (full Turkish character coverage).
-* **Built-in PDF Workspace:** Merge multiple documents, split or compress PDFs, highlight passages, and edit text directly inside PDF pages.
-* **Offline OCR for Scanned Documents:** Extracts selectable text from scanned PDFs and images locally using bundled `Tesseract` language data (`TR` / `EN`) without internet access.
-* **Offline Local Neural Translation (`NLLB-200`):** Runs a downloadable local translation model via `Transformers.js` to translate documents offline while preserving layout.
-* **Code-to-Doc Report Builder:** Renders structured Python/HTML document scripts directly into formatted `PDF`, `DOCX`, or `PPTX` technical summaries with plots and tables.
-
----
-
-## Architecture Summary
-
-* **Desktop Runtime:** Electron (`contextIsolation: true`, `nodeIntegration: false`, isolated IPC bridge)
-* **Frontend:** React 18 + Webpack 5
-* **Local Processing Engines:** `pdf-lib`, `@pdf-lib/fontkit`, `pdfjs-dist`, `tesseract.js`, `docx`, `mammoth`, `pptxgenjs`, `xlsx`, `@huggingface/transformers`
-
----
-
-> *This repository is a visual project showcase. Source code is kept private and available for live demonstration upon request.*
+> *Built for personal daily workflow using AI-assisted coding tools (Electron/React local runtime). Visual showcase only — source code is kept private.*
+```
