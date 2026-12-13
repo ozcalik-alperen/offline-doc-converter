@@ -1,6 +1,6 @@
 # Offline Document Converter, PDF Editor & Local Translator — Showcase
 
-A local Windows desktop utility built to convert, merge/edit, OCR, and translate large technical documents directly on my computer — avoiding web upload limits and external cloud servers.
+A local Windows desktop utility built to convert, merge/edit, OCR, and translate large technical documents directly on my computer avoiding web upload limits and external cloud servers.
 
 ![Offline Document Converter Demo](docs/converter_demo.gif)
 
