@@ -14,7 +14,7 @@ While working with long engineering reports, scanned standards, and datasheets, 
 
 * **Multi-Format Conversion:** Local conversion between `PDF`, `DOCX`, `PPTX`, `XLSX`, `JPG`, `PNG`, and `WebP` with full Turkish character support.
 * **PDF Workspace:** Merge multiple files, split or compress PDFs, highlight sections, and edit text inside PDF pages.
-* **Offline OCR:** Extracts selectable text from scanned PDFs and images locally using bundled `Tesseract` (`TR` / `EN`) language data.
+* **Offline OCR:** Extracts selectable text from scanned PDFs locally using bundled `Tesseract` (`TR` / `EN`) language data.
 * **Offline Document Translation:** Uses a downloadable local translation model (`NLLB-200`) to translate documents without internet access while keeping page formatting.
 
 ---
