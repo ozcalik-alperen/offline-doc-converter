@@ -20,4 +20,3 @@ While working with long engineering reports, scanned standards, and datasheets, 
 ---
 
 > *Built for personal daily workflow using AI-assisted coding tools (Electron/React local runtime). Visual showcase only — source code is kept private.*
-```
